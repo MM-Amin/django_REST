@@ -1,3 +1,4 @@
+[
 {
   "aetherCommand": "aether --bind 127.0.0.1:10819 --protocol masque --scan balanced --ip v4 --masque-sni chatgpt.com --h2 --tls-ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:ECDHE-ECDSA-AES128-SHA:ECDHE-RSA-AES128-SHA:ECDHE-ECDSA-AES256-SHA:ECDHE-RSA-AES256-SHA --tls-groups X25519MLKEM768:X25519:P-256:P-384:P-521 --tls-sigalgs mldsa44:mldsa65:mldsa87:rsa_pss_rsae_sha256:ecdsa_secp256r1_sha256:ed25519:rsa_pss_rsae_sha384:rsa_pss_rsae_sha512:rsa_pkcs1_sha256:rsa_pkcs1_sha384:rsa_pkcs1_sha512:ecdsa_secp384r1_sha384:ecdsa_secp521r1_sha512 --disable-grease --disable-session-ticket --disable-extension-permutation --peer 162.159.198.255:443 --quick-reconnect --upstream socks5://127.0.0.1:10822",
   "dns": {
@@ -1311,3 +1312,4 @@
     ]
   }
 }
+]
